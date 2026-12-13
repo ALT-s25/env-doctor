@@ -1,5 +1,9 @@
 # EnvDoctor
 
+[下载 Windows x64 免安装版](https://github.com/ALT-s25/env-doctor/releases/download/v0.3.0/EnvDoctor.exe) · [打开源码实验课](LESSON.md)
+
+双击启动。程序未签名。下文中 Python 安装步骤仅用于源码版。
+
 检查本机开发工具的可用性、重复 PATH 条目与不存在的目录。只读诊断，支持 JSON。
 
 ## 打开桌面版
